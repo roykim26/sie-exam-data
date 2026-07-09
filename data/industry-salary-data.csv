@@ -1,0 +1,13 @@
+role,role_category,avg_salary_usd,salary_range_min_usd,salary_range_max_usd,requires_sie,requires_topoff,experience_level
+Financial Representative,Entry Level,55000,40000,75000,true,true,0-2 years
+Investment Banking Analyst,Entry Level,85000,70000,120000,true,true,0-2 years
+Securities Trader,Entry Level,75000,60000,150000,true,true,0-3 years
+Compliance Analyst,Entry Level,65000,50000,90000,true,true,0-2 years
+Wealth Management Associate,Entry Level,60000,45000,85000,true,true,0-2 years
+Research Associate,Entry Level,70000,55000,100000,true,true,0-2 years
+Operations Analyst,Entry Level,55000,42000,70000,true,false,0-2 years
+Customer Service Representative,Entry Level,45000,35000,55000,true,false,0-1 years
+Branch Manager,Mid Level,95000,75000,140000,true,true,5+ years
+Portfolio Manager,Senior Level,120000,90000,250000,true,true,7+ years
+Investment Advisor,Senior Level,100000,75000,200000,true,true,5+ years
+Chief Compliance Officer,Executive Level,180000,140000,300000,true,true,10+ years
