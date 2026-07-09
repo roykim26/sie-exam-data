@@ -1,0 +1,10 @@
+exam,exam_name,category,questions,duration_minutes,passing_score,sie_required,sponsorship_required,career_path
+Series 6,Investment Company Products/Variable Contracts Representative,Securities,50,90,70%,true,true,Mutual funds and variable annuities
+Series 7,General Securities Representative,Securities,125,225,72%,true,true,General securities (stocks bonds options)
+Series 57,Securities Trader,Securities,100,180,72%,true,true,Equity trading
+Series 66,Uniform Combined State Law,State Law,100,150,73%,true,true,Investment advisor representative
+Series 79,Investment Banking Representative,Securities,75,150,73%,true,true,Investment banking activities
+Series 82,Private Securities Representative,Securities,50,90,70%,true,true,Private placements
+Series 86,Research Analyst - General Module,Research,75,150,72%,true,true,Equity research
+Series 87,Research Analyst - Specialty Module,Research,25,60,72%,true,true,Equity research specialty
+Series 99,Operations Professional,Operations,50,90,70%,true,true,Back office operations
