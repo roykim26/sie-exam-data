@@ -1,0 +1,23 @@
+item,value,notes
+exam_name,SIE - Securities Industry Essentials,Full name
+exam_body,FINRA,Financial Industry Regulatory Authority
+regulator,SEC,Securities and Exchange Commission
+exam_category,Representative Level,Entry-level qualification
+prerequisites,None,No experience or sponsorship required
+minimum_age,18 years old,Must be 18 on exam day
+exam_questions_scored,75,Scored questions
+exam_questions_unscored,10,Pretest questions (not scored)
+total_questions,85,Including unscored
+exam_duration_minutes,105,1 hour 45 minutes
+passing_score,70%,Must answer 53 of 75 scored correctly
+question_format,Multiple choice,4 answer choices
+exam_delivery,Proctored,At Prometric test centers
+exam_fee_usd,80,As of 2024
+scheduling,Online,Through FINRA website
+results,Immediate,Available right after exam
+validity,No expiration,SIE never expires
+retake_waiting_period,30 days,First retake; 30 days after each subsequent attempt
+max_attempts_per_year,3,Within 12 months
+sponsorship_required,false,Can take without firm sponsorship
+continuing_education,Not required,SIE has no CE requirement
+exam_updates,Periodic,FINRA updates content outline
